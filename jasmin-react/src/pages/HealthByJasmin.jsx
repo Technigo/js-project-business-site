@@ -532,7 +532,7 @@ function Booking({ t, slotPrefix, treatmentIds, onDone }) {
           date: dateStr,
           time: timeStr,
         })
-        .select()
+        .select("booking_id")
         .single();
       if (error) throw error;
 
