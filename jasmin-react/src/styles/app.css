@@ -12,7 +12,7 @@
      8. RESPONSIVT     – platta, mobil, dator
    ============================================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
 
 /* ============================================================================
    1. GRUND
@@ -256,7 +256,7 @@ p {
    ============================================================================ */
 
 /* ── Gemensamt ── */
-.content-section { padding: clamp(72px, 9vw, 128px) 0; }
+
 .section-inner { max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 56px); }
 
 .section-label {
@@ -276,14 +276,6 @@ p {
   letter-spacing: -0.025em;
   margin: 0 0 1.5rem;
   line-height: 1.12;
-}
-
-.content-section h3 {
-  font-size: clamp(13px, 2.2vw, 16px);
-  color: #5c7c8a;
-  margin: 1.75rem 0 0.5rem;
-  font-weight: 500;
-  letter-spacing: 0.01em;
 }
 
 /* ── Knapp i Ayurveda- och Yoga-sektionerna (och på Boka-sidan) ── */
@@ -375,101 +367,10 @@ p {
 }
 
 /* Kursens rubriker och listor */
-.course-title { text-align: center; font-weight: 700; }
-.cb-text .course-title { color: #5c7c8a; }
-
-.yoga-schedule-row { display: flex; align-items: center; gap: 8px; }
-.yoga-col-schedule { font-size: 13px; color: #555; display: block; }
 
 /* ── Citat ── */
-.quote-section {
-  width: 100%;
-  display: flex;
-  border: none;
-  align-items: center;
-  justify-content: center;
-  background: #e8f0f2;
-  min-height: 200px;
-  padding: 40px 20px;
-}
-.quote-section p { text-align: center; font-size: clamp(14px, 2.5vw, 20px); color: #2f4651; padding: 5px; margin: 0; max-width: 700px; }
 
 /* ── Recensioner ── */
-.testimonials-section {
-  background: #f4f7f8;
-  padding: clamp(72px, 9vw, 120px) 0;
-  border-top: 1px solid #e3ecee;
-}
-.testimonials-section h2 {
-  font-size: clamp(28px, 5vw, 48px);
-  font-weight: 300;
-  color: #2f4651;
-  letter-spacing: -0.025em;
-  margin: 0;
-  line-height: 1.12;
-}
-
-.testimonials-shelf-wrap {
-  position: relative;
-  margin-top: clamp(32px, 5vw, 56px);
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-.testimonials-shelf {
-  display: flex;
-  gap: 20px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-  -webkit-overflow-scrolling: touch;
-  padding-bottom: 4px;
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-.testimonials-shelf::-webkit-scrollbar { display: none; }
-
-.shelf-arrow {
-  flex-shrink: 0;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid #d9e4e7;
-  background: #fff;
-  color: #5c7c8a;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.15s, border-color 0.15s;
-  padding: 0;
-}
-.shelf-arrow:hover { background: #f3f7f8; border-color: #5c7c8a; }
-
-.testimonial-card {
-  background: #fff;
-  border: 1px solid #e3ecee;
-  border-radius: 4px;
-  padding: clamp(20px, 3vw, 32px);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 20px;
-  flex-shrink: 0;
-  width: calc((100% - 40px) / 2.5);
-  min-width: 260px;
-  scroll-snap-align: start;
-}
-.testimonial-stars { font-size: 0.85rem; color: #c8a84b; letter-spacing: 2px; margin-bottom: 4px; }
-.testimonial-text {
-  font-size: clamp(13px, 1.7vw, 15px);
-  color: #555;
-  line-height: 1.8;
-  font-style: italic;
-  margin: 0;
-  max-width: 100%;
-}
-.testimonial-author { font-size: 11px; letter-spacing: 0.14em; color: #6a97a6; text-transform: uppercase; font-weight: 500; }
 
 /* ============================================================================
    5. BOKA-SIDAN
@@ -521,7 +422,7 @@ p {
 .wsr-type { font-size: 14px; color: #333; }
 .wsr-type-loc { font-size: 0.72rem; color: #86a9b4; display: block; margin-top: 1px; }
 .wsr-time-inline { font-size: 0.75rem; color: #888; margin-top: 2px; display: block; }
-.wsr-price { font-size: 0.78rem; font-weight: 600; color: #5c7c8a; white-space: nowrap; align-self: center; }
+
 .wsr-btn {
   font-size: 12px;
   font-weight: 500;
@@ -646,7 +547,7 @@ p {
 
 /* ── Alla datum ── */
 .dates-grid { display: flex; flex-direction: column; gap: 5px; margin-bottom: 1rem; }
-.dates-grid-row { display: grid; grid-template-columns: 84px repeat(3, 1fr); gap: 4px; align-items: stretch; }
+
 .dates-grid-label { display: flex; align-items: center; gap: 3px; padding: 6px; background: #f3f7f8; border-radius: 8px; }
 .dgr-wd, .dgr-mo { font-size: 10px; color: #888; }
 .dgr-dd { font-size: 14px; font-weight: 600; color: #4a6b7c; }
@@ -667,7 +568,6 @@ p {
 .dgr-slot.disabled { opacity: 0.38; cursor: not-allowed; }
 .dgr-time { font-size: 13px; font-weight: 700; color: #4a6b7c; }
 .dgr-slot.selected .dgr-time { color: #36505b; }
-.dgr-slot-spacer { min-height: 40px; }
 
 /* ── Formulär (steg 2) ── */
 .booking-form-wrap { border: 0.5px solid #d9e4e7; border-radius: 12px; background: #fff; padding: 22px; margin-bottom: 1rem; scroll-margin-top: 80px; }
@@ -788,15 +688,11 @@ p {
 .footer-logo { height: 36px; opacity: 0.9; filter: brightness(2); }
 .footer-tagline { font-size: 0.78rem; color: rgba(255,255,255,0.45); letter-spacing: 0.06em; margin: 0; }
 
-.footer-links { display: flex; flex-direction: column; gap: 10px; align-items: center; }
-.footer-links a { font-size: 0.82rem; color: rgba(255,255,255,0.65); letter-spacing: 0.05em; transition: color 0.2s; }
-
 .footer-contact { display: flex; flex-direction: column; gap: 10px; align-items: flex-end; }
 .footer-loc { font-size: 0.82rem; color: rgba(255,255,255,0.55); text-align: center; }
 .footer-email,
 .footer-ig { font-size: 0.82rem; color: rgba(255,255,255,0.65); transition: color 0.2s; display: flex; align-items: flex-end; gap: 6px; }
 .footer-ig i { font-size: 1rem; }
-.footer-links a:hover,
 .footer-email:hover,
 .footer-ig:hover { color: #fff; text-decoration: none; }
 
@@ -808,7 +704,6 @@ p {
   font-size: 0.75rem;
   color: rgba(255,255,255,0.3);
 }
-
 
 /* ============================================================================
    7b. MODERNARE UTSEENDE – serif-rubriker, mer luft, kort
@@ -823,25 +718,21 @@ body { background: #fcfdfd; }
 .hero-title,
 .content-section h2,
 .cb-text h2,
-.testimonials-section h2,
 .week-schedule-title,
-.about-split-head h2,
-.quote-section p { font-family: var(--serif); }
+.about-split-head h2 { font-family: var(--serif); }
 
 .hero-title { font-size: clamp(2.8rem, 6.5vw, 5.4rem); font-weight: 400; letter-spacing: -0.01em; }
 .page-hero-inner { max-width: 900px; }
 .content-section h2,
-.testimonials-section h2,
 .week-schedule-title { font-size: clamp(36px, 5.5vw, 60px); font-weight: 400; }
 .cb-text h2 { font-size: clamp(36px, 4.6vw, 54px); font-weight: 400; }
 .about-split-head h2 { font-size: clamp(48px, 7.5vw, 92px); font-weight: 300; }
-.quote-section p { font-size: clamp(22px, 3.6vw, 34px); font-style: italic; line-height: 1.4; max-width: 820px; }
 
 /* Mer luft mellan sektionerna */
 .content-section { padding: clamp(88px, 11vw, 150px) 0; }
 
 /* Mjukare kort och skuggor */
-.testimonial-card { border-radius: 14px; box-shadow: 0 2px 14px rgba(47,70,81,0.05); }
+
 .booking-form-wrap,
 .booking-confirm,
 .booking-course-box { box-shadow: 0 2px 14px rgba(47,70,81,0.05); }
@@ -869,22 +760,9 @@ body { background: #fcfdfd; }
 .treat-card-link { font-size: 13px; font-weight: 600; color: #5c7c8a; letter-spacing: 0.04em; }
 
 /* Kursens innehåll (sex kort) */
-.session-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: clamp(32px, 5vw, 56px); }
-.session-card {
-  text-align: left;
-  padding: 28px 24px;
-  background: #fff;
-  border: 1px solid #e3ecee;
-  border-radius: 14px;
-  box-shadow: 0 2px 14px rgba(47,70,81,0.05);
-}
-.session-num { display: block; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #6a97a6; font-weight: 500; margin-bottom: 10px; }
-.content-section .session-card h3 { font-family: var(--serif); font-size: 24px; font-weight: 500; color: #2f4651; margin: 0 0 10px; line-height: 1.2; }
-.session-card p { margin: 0; font-size: 13px; color: #666; max-width: 100%; }
-.session-grid + .section-book-btn { margin-top: 2.5rem; }
 
-@media (max-width: 1024px) { .treat-grid, .session-grid { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 667px)  { .treat-grid, .session-grid { grid-template-columns: 1fr; } }
+@media (max-width: 1024px) { .treat-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 667px)  { .treat-grid { grid-template-columns: 1fr; } }
 
 /* Menyknapp: vit mot den blå menyn */
 .nav-book-btn { background: #fff; color: #3f5b6b !important; }
@@ -932,8 +810,8 @@ body { background: #fcfdfd; }
   .about-split-head h2 { font-size: 3.6rem; }
   .checkerboard-section .cb-cell { min-height: clamp(260px, 60vw, 400px); }
 
-  .shelf-arrow { width: 30px; height: 30px; }
-  .testimonial-card { width: calc(100% - 16px); min-width: 0; padding: clamp(18px, 5vw, 24px); }
+  
+  
 
   /* Boka-sidan: knappen hamnar på egen rad */
   .week-schedule-section .section-inner { padding: 0 clamp(16px, 5vw, 24px); }
@@ -957,7 +835,7 @@ body { background: #fcfdfd; }
   .footer-inner { grid-template-columns: 1fr; text-align: center; gap: 28px; }
   .footer-brand { align-items: center; }
   .footer-tagline { text-align: center; }
-  .footer-links { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 12px 20px; }
+  
   .footer-contact { align-items: center; }
   .footer-loc { text-align: center; }
 }

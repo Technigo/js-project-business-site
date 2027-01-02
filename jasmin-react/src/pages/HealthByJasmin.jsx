@@ -34,7 +34,6 @@ for (let m = toMin("18:00"); m + LENGTH <= toMin("20:45"); m += 15) {
 
 // Månad 0 = januari
 const ENTRIES = [
-  [new Date(2026, 11, 23), [makeSlot("10:00"), makeSlot("11:15")]],
   ...[6, 13, 20, 27].map((d) => [new Date(2027, 0, d), WED_SLOTS]),
   ...[3, 10, 17, 24].map((d) => [new Date(2027, 1, d), WED_SLOTS]),
 ].flatMap(([date, slots]) => slots.map((slot) => ({ date, slot })));
@@ -48,7 +47,7 @@ const TRANSLATIONS = {
   sv: {
     nav: {
       aboutMe: "Om mig",
-      yoga: "Ayurveda & Yoga",
+      yoga: "Yoga",
       ayurveda: "Ayurveda",
       book: "Boka",
     },
@@ -60,14 +59,14 @@ const TRANSLATIONS = {
     },
     hero: {
       eyebrow: "Yoga & Ayurveda · Stockholm · 2015",
-      sub: "massage, rådgivning och ayurvedayoga kurser i Stockholm.",
+      sub: "Massage, rådgivning och yogaklasser i Stockholm.",
       scrollLabel: "Scrolla ned",
     },
     about: {
       label: "Om mig",
       p1: "Det är jag som är Jasmin, personen bakom Health by Jasmin, ett företag baserat i Stockholm, Sverige. Jag har praktiserat Ayurveda och Yoga sedan 2011. Det som först drog mig till praktikerna var strukturen, rytmen och sättet som de båda sätter saker i fokus, ibland mjukt, ibland med kraft.",
       p2: "Jag förälskade mig i deras holistiska förhållningssätt och hur de utmanar dig att se på dig själv och dina vanor. År 2015 startade jag Health by Jasmin för att kunna dela det som resonerat hos mig under åren.",
-      p3: "Det här gör jag i små doser genom Ayurveda & Yoga kurser, ayurvediska behandlingar och rådgivning. Välkommen!",
+      p3: "Det här gör jag i små doser genom yogaklasser, ayurvediska behandlingar och rådgivning. Välkommen!",
     },
     ayurveda: {
       label: "Hälsa & välmående",
@@ -82,41 +81,7 @@ const TRANSLATIONS = {
       radgivningP1:
         "En individuell rådgivning där vi läser din puls och egenskaper som tillhör vata, pitta och kapha. Utifrån pulsen samtalar vi om ditt välmående och din livsstil. Rådgivningen avslutas med att du får råd och tips, baserade på både puls och samtal, som stödjer dig. Det kan handla om andningsövning, sömn, dygnsrytm och mat.",
     },
-    yoga: {
-      label: "Kurs",
-      intro:
-        "En kurs för dig som vill lära dig om, förnya eller fortsätta växa inom ayurveda och yoga.",
-      sub: "Bokning öppnar snart",
-      p1: "Vi lär oss, hittar nya rutiner, rör oss och skriver tillsammans.",
-      p2Title: "Varje tillfälle är 90 minuter",
-      parts: [
-        {
-          title: "Ayurveda",
-          text: "Du får lyssna till ett specifikt tema inom ayurveda.",
-        },
-        {
-          title: "Yoga",
-          text: "Rörelse i stående och sittande positioner. Varje position har ett syfte och är bra för vata, pitta och kapha. Vi avslutar med kroppsscanning.",
-        },
-        { title: "Journal", text: "Vi skriver journal mellan veckorna." },
-        {
-          title: "Vardagsövning",
-          text: "Du får en liten övning att prova hemma till nästa gång, och vi pratar om hur det gick.",
-        },
-      ],
-      contentLabel: "Kursen",
-      contentTitle: "Kursens innehåll",
-      sessionLabel: "Tillfälle",
-      sessionMeta: "17:30–19:00 · Yoga och kroppsscanning",
-      sessions: [
-        "Ayurveda, vad är det?",
-        "Doshorna, vårt utseende och våra personligheter",
-        "Doshorna, vår fysik och våra sinnen",
-        "Livets rytmer",
-        "Agni och ama",
-        "Mat som medicin",
-      ],
-    },
+    yoga: { label: "Klasser", intro: "Yogaklasser kommer snart." },
     treatments: [
       {
         id: "abhyanga",
@@ -168,15 +133,15 @@ const TRANSLATIONS = {
         },
         {
           id: "kurs",
-          type: "Ayurveda & Yoga",
+          type: "Yoga",
           loc: "",
-          time: "6 tillfällen · 90 min",
+          time: "Kommer snart",
         },
       ],
       courseText:
-        "Bokningen till kursen öppnar snart. Skicka en intresseanmälan så hör jag av mig när det är dags.",
+        "Yogaklasser kommer snart. Skicka en intresseanmälan så hör jag av mig.",
       courseMailLabel: "Skicka intresseanmälan",
-      courseMailSubject: "Intresseanmälan Ayurveda & Yoga",
+      courseMailSubject: "Intresseanmälan Yoga",
     },
     booking: {
       andra: "Ändra",
@@ -227,7 +192,7 @@ const TRANSLATIONS = {
   en: {
     nav: {
       aboutMe: "About me",
-      yoga: "Ayurveda & Yoga",
+      yoga: "Yoga",
       ayurveda: "Ayurveda",
       book: "Book",
     },
@@ -235,14 +200,14 @@ const TRANSLATIONS = {
     home: { treatLabel: "Book", treatTitle: "Treatments", treatLink: "Book →" },
     hero: {
       eyebrow: "Yoga & Ayurveda · Stockholm · 2015",
-      sub: "Massage, consultation and Ayurveda & Yoga in Stockholm.",
+      sub: "Massage, consultation and yoga classes in Stockholm.",
       scrollLabel: "Scroll down",
     },
     about: {
       label: "About me",
       p1: "I am Jasmin, the person behind Health by Jasmin, a business based in Stockholm, Sweden. I have practised Ayurveda and Yoga since 2011. What first drew me to both practices was the structure, the rhythm and the way they both bring things into focus, sometimes gently, sometimes with force.",
       p2: "I fell in love with their holistic approach and how they challenge you to look at yourself and your habits. In 2015 I started Health by Jasmin to share what has resonated with me over the years.",
-      p3: "I do this in small doses through Ayurveda & Yoga courses, ayurvedic treatments and consultations. Welcome!",
+      p3: "I do this in small doses through yoga classes, ayurvedic treatments and consultations. Welcome!",
     },
     ayurveda: {
       label: "Health & wellbeing",
@@ -257,41 +222,7 @@ const TRANSLATIONS = {
       radgivningP1:
         "An individual consultation where we read your pulse and the qualities belonging to vata, pitta and kapha. Based on the pulse, we talk about your wellbeing and your lifestyle. The consultation ends with advice and tips, based on both the pulse and the conversation, to support you. It can be about breathing exercises, sleep, daily rhythm and food.",
     },
-    yoga: {
-      label: "Course",
-      intro:
-        "A course for you who want to learn about, renew or keep growing within ayurveda and yoga.",
-      sub: "Booking opens soon",
-      p1: "We learn, find new routines, move and write together.",
-      p2Title: "Each session is 90 minutes",
-      parts: [
-        {
-          title: "Ayurveda",
-          text: "You get to listen to a specific theme within ayurveda.",
-        },
-        {
-          title: "Yoga",
-          text: "Movement in standing and seated positions. Every position has a purpose and is good for vata, pitta and kapha. We finish with a body scan.",
-        },
-        { title: "Journal", text: "We write a journal between the weeks." },
-        {
-          title: "Everyday practice",
-          text: "You get a small exercise to try at home before the next session, and we talk about how it went.",
-        },
-      ],
-      contentLabel: "The course",
-      contentTitle: "What we cover",
-      sessionLabel: "Session",
-      sessionMeta: "17:30–19:00 · Yoga and body scan",
-      sessions: [
-        "What is ayurveda?",
-        "The doshas, our appearance and personalities",
-        "The doshas, our physiology and senses",
-        "The rhythms of life",
-        "Agni and ama",
-        "Food as medicine",
-      ],
-    },
+    yoga: { label: "Classes", intro: "Yoga classes are coming soon." },
     treatments: [
       {
         id: "abhyanga",
@@ -343,15 +274,15 @@ const TRANSLATIONS = {
         },
         {
           id: "kurs",
-          type: "Ayurveda & Yoga",
+          type: "Yoga",
           loc: "",
-          time: "6 sessions · 90 min",
+          time: "Coming soon",
         },
       ],
       courseText:
-        "Booking for the course opens soon. Send an expression of interest and I will get back to you when it is time.",
+        "Yoga classes are coming soon. Register your interest and I will get back to you.",
       courseMailLabel: "Send expression of interest",
-      courseMailSubject: "Interest in Ayurveda & Yoga",
+      courseMailSubject: "Interest in Yoga",
     },
     booking: {
       andra: "Change",
@@ -710,11 +641,11 @@ function Booking({ t, slotPrefix, treatmentIds, onDone }) {
             {nextAvailable.length === 0 ? (
               <p className="booking-no-slots">{b.noSlotsMsg}</p>
             ) : (
-              <div className="next-slot-row" style={{ flexWrap: "wrap" }}>
+              <div className="next-slot-row">
                 {nextAvailable.map(({ i, date, slot }) => (
                   <button
                     key={i}
-                    className={`next-slot-btn${dateIdx === i ? " selected" : ""}${!treatment ? " no-treatment" : ""}`}
+                    className={`next-slot-btn${dateIdx === i ? " selected" : ""}`}
                     disabled={!treatment}
                     onClick={() => handleDate(i)}
                   >
@@ -922,7 +853,6 @@ function HomePage({ t, lang }) {
           </a>
         </div>
       </section>
-
       <section id="om-mig" className="content-section about-bg">
         <div className="section-inner">
           <div className="about-split fade-up">
@@ -942,7 +872,6 @@ function HomePage({ t, lang }) {
           </div>
         </div>
       </section>
-
       <section id="behandlingar" className="content-section">
         <div className="section-inner">
           <span className="section-label">{t.home.treatLabel}</span>
@@ -961,7 +890,6 @@ function HomePage({ t, lang }) {
           </div>
         </div>
       </section>
-
       <section className="checkerboard-section" id="ayurveda">
         <div className="cb-cell cb-img">
           <img
@@ -986,18 +914,8 @@ function HomePage({ t, lang }) {
         </div>
         <div className="cb-cell cb-text cb-text-alt fade-up" id="yoga">
           <span className="section-label">{t.yoga.label}</span>
-          <h2>Ayurveda &amp; Yoga</h2>
-          <p className="yoga-intro">{t.yoga.intro}</p>
-          <p>{t.yoga.p1}</p>
-          <p className="course-title">{t.yoga.p2Title}</p>
-          {t.yoga.parts.map((pt) => (
-            <p key={pt.title}>
-              <strong>{pt.title}:</strong> {pt.text}
-            </p>
-          ))}
-          <span className="yoga-schedule-row">
-            <span className="yoga-col-schedule">{t.yoga.sub}</span>
-          </span>
+          <h2>Yoga</h2>
+          <p>{t.yoga.intro}</p>
           <a href="#boka" className="section-book-btn">
             {t.buttons.interest}
           </a>
@@ -1005,28 +923,7 @@ function HomePage({ t, lang }) {
         <div className="cb-cell cb-img">
           <img src="/assets/ashtanga.jpeg" alt="Yoga" className="cb-img-fill" />
         </div>
-      </section>
-
-      <section id="kursinnehall" className="content-section about-bg">
-        <div className="section-inner">
-          <span className="section-label">{t.yoga.contentLabel}</span>
-          <h2>{t.yoga.contentTitle}</h2>
-          <div className="session-grid fade-up">
-            {t.yoga.sessions.map((title, i) => (
-              <div key={title} className="session-card">
-                <span className="session-num">
-                  {t.yoga.sessionLabel} {i + 1}
-                </span>
-                <h3>{title}</h3>
-                <p>{t.yoga.sessionMeta}</p>
-              </div>
-            ))}
-          </div>
-          <a href="#boka" className="section-book-btn">
-            {t.buttons.interest}
-          </a>
-        </div>
-      </section>
+      </section>{" "}
     </>
   );
 }
@@ -1054,7 +951,7 @@ function BookingPage({ t }) {
                   className={`week-schedule-row${open === row.id ? " wsr-active" : ""}`}
                   onClick={() => setOpen(open === row.id ? null : row.id)}
                 >
-                  <span className="wsr-info" style={{ flex: 1 }}>
+                  <span className="wsr-info">
                     <span className="wsr-type">{row.type}</span>
                     {row.loc && <span className="wsr-type-loc">{row.loc}</span>}
                     <span className="wsr-time-inline">{row.time}</span>
